@@ -79,7 +79,7 @@ spec:
         readOnly: true
   steps:
     - name: collect-collectors-resources
-      image: quay.io/konflux-ci/release-service-utils@sha256:181f44598b24b24538a9745b96c1fc0f986aa3a12597a2414fd3243ef47eca22
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:91f83a6a90218a4b75418d129de262549e2c72ab44ee5c7dd1de3993cfb9f5f5
       env:
         - name: "PREVIOUS_RELEASE"
           value: '$(params.previousRelease)'

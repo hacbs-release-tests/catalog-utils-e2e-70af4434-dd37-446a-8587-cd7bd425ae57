@@ -133,7 +133,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: run-script
-      image: quay.io/konflux-ci/release-service-utils@sha256:1f00f8d68efd1ac3e7374ea966badd8ef4d4dc3e84c5aa2104220c9a096c2b18
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:91f83a6a90218a4b75418d129de262549e2c72ab44ee5c7dd1de3993cfb9f5f5
       computeResources:
         limits:
           memory: 512Mi
